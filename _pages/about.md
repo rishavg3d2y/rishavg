@@ -36,8 +36,8 @@ I graduated from Chennai Mathematical Institute, [(CMI)](https://www.cmi.ac.in/)
 
 <span style="color:#8fba8a"> Talks </span> 🗣️:
 =======
-- <span style="color:#f272a9">**Mind the Gap? Not for SVP Hardness under ETH**</span>, @ ICALP26 [Slides](https://drive.google.com/file/d/124BmpePOC_JwNhdV6Y4edNOQdW2BdC36/view?usp=sharing)
-- <span style="color:#f272a9">**Tight Lower Bound for Approximating Parametrized Maximum Likelihood Decoding under ETH**</span>, @ CCC26 [Slides](https://drive.google.com/file/d/19uJjJPny48eXZHSi08NB2ZKNRVYTfPFF/view?usp=sharing)
+- <span style="color:#f272a9">**Mind the Gap? Not for SVP Hardness under ETH**</span>, @ ICALP26 [[Slides]](https://drive.google.com/file/d/124BmpePOC_JwNhdV6Y4edNOQdW2BdC36/view?usp=sharing)
+- <span style="color:#f272a9">**Tight Lower Bound for Approximating Parametrized Maximum Likelihood Decoding under ETH**</span>, @ CCC26 [[Slides]](https://drive.google.com/file/d/19uJjJPny48eXZHSi08NB2ZKNRVYTfPFF/view?usp=sharing)
 
 ---
 
