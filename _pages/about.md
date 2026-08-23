@@ -47,4 +47,4 @@ I graduated from Chennai Mathematical Institute, [(CMI)](https://www.cmi.ac.in/)
 - Aug 2023 - Dec 2023, TA for Design and Analysis of Algorithms @ CMI
 - Aug 2024 - Dec 2024, TA for CS4234 (Optimsation Algorithms) @ NUS
 - Aug 2025 - Dec 2025 and Aug 2026 - Dec 2026, TA for CS1231S (Discrete Structures) @ NUS
-- 
+  
