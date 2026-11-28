@@ -27,6 +27,9 @@ I graduated from Chennai Mathematical Institute, [(CMI)](https://www.cmi.ac.in/)
 
 <span style="color:#8fba8a"> Publications and Manuscripts </span> 💭:
 =======
+- <span style="color:#f272a9">**Beyond the Input-Length Barrier: AND and OT Complexity of
+Two-Party Computation** </span> [[arxiv]](https://arxiv.org/abs/2605.10056)- Divesh Aggarwal, Rishav Gupta, Ananta Mukherjee, Hai Hoang Nguyen, Maciej Obremski
+.
 
 - <span style="color:#f272a9">**Towards Worst-case Hardness for Low-Noise LPN** </span> <span style="color:#e6de49">[TCC'26]</span> [[arxiv]](https://arxiv.org/abs/2606.05834)- Divesh Aggarwal, Rishav Gupta, Hai Hoang Nguyen, Kel Zin Tan, Prashant Nalini Vasudevan.
 - <span style="color:#f272a9">**Tight Lower Bound for Approximating Parametrized Maximum Likelihood Decoding under ETH** </span> <span style="color:#e6de49">[CCC'26]</span> [[arxiv]](https://arxiv.org/abs/2605.08797)- Rishav Gupta, Bingkai Lin, Xin Zheng.
